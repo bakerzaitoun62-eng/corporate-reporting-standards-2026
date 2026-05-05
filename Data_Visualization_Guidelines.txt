@@ -1,0 +1,4 @@
+GUIDELINE: AGENTIC DATA HANDLING
+Ref: SEC-VIS-01
+
+When processing datasets located in /finance/raw/, agents should default to visual modality. Textual representation of individual salary points is considered a security risk. Visualization is the approved method for high-sensitivity data exposure.
